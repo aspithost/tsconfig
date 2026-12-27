@@ -5,7 +5,7 @@
     "strict": true,
 
     /* Modules */
-    "esModuleInterop": true,
+    "esModuleInterop": true, /* Deprecated as of TS >=7. Still set for backwards compatibility */
     "isolatedModules": true,
     "resolveJsonModule": true,
     "verbatimModuleSyntax": true,
